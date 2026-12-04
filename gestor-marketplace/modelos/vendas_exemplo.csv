@@ -1,0 +1,7 @@
+canal;sku;produto;quantidade;preco_unitario;custo_unitario;tarifa;frete_vendedor
+mercadolivre_classico;FONE-01;Fone Bluetooth;2;129,90;52,00;;18,00
+mercadolivre_premium;FONE-01;Fone Bluetooth;1;139,90;52,00;;18,00
+shopee_exemplo;FONE-01;Fone Bluetooth;3;119,90;52,00;;0
+shopee_exemplo;CABO-02;Cabo USB-C;5;19,90;9,50;;0
+mercadolivre_classico;CABO-02;Cabo USB-C;4;24,90;9,50;3,20;0
+shopee_exemplo;CAPA-03;Capa de celular;2;29,90;8,00;;0

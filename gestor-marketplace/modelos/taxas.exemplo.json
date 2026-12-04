@@ -1,0 +1,28 @@
+{
+  "_leia": "Arquivo de EXEMPLO. As tarifas variam por categoria, tipo de anúncio e perfil do vendedor e mudam com frequência. Copie para taxas.json, ajuste com os valores do seu painel de vendedor e preencha fonte e verificado_em.",
+  "canais": {
+    "mercadolivre_classico": {
+      "percentual": 12,
+      "custo_fixo": 0,
+      "fonte": "https://www.mercadolivre.com.br/ajuda/870",
+      "verificado_em": "2026-12-02",
+      "observacao": "A página oficial informa tarifa do Clássico entre 10% e 14% conforme a categoria; 12% é só um exemplo. Produtos de valor baixo podem ter custo fixo por venda: confira no simulador de custos do Mercado Livre."
+    },
+    "mercadolivre_premium": {
+      "percentual": 17,
+      "custo_fixo": 0,
+      "fonte": "https://www.mercadolivre.com.br/ajuda/870",
+      "verificado_em": "2026-12-02",
+      "observacao": "A página oficial informa tarifa do Premium entre 15% e 19% conforme a categoria; 17% é só um exemplo."
+    },
+    "shopee_exemplo": {
+      "faixas": [
+        { "ate": 79.99, "percentual": 20, "custo_fixo": 4 },
+        { "ate": null, "percentual": 14, "custo_fixo": 20 }
+      ],
+      "fonte": "",
+      "verificado_em": "",
+      "observacao": "Valores ilustrativos e NÃO verificados em fonte oficial. Mostra como montar tarifas por faixa de preço. Substitua pelos valores da Central do Vendedor Shopee."
+    }
+  }
+}
